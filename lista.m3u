@@ -1,0 +1,19 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="TVBrasil" tvg-name="TV Brasil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/TV_Brasil_logo_2019.png" group-title="Notícias",TV Brasil
+https://tvbrasil.ebc.com.br/hls/tvbrasil.m3u8
+
+#EXTINF:-1 tvg-id="TVCamara" tvg-name="TV Câmara" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/04/Logo_da_TV_C%C3%A2mara.png" group-title="Governo",TV Câmara
+https://stream3.camara.leg.br/tv1/manifest.m3u8
+
+#EXTINF:-1 tvg-id="TVCultura" tvg-name="TV Cultura" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0a/Logo_TV_Cultura_2013.png" group-title="Cultura",TV Cultura
+https://streaming.cmais.com.br/live-tv-cultura/smil:tv_cultura.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVCulturaSP" tvg-name="TV Cultura SP" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0a/Logo_TV_Cultura_2013.png" group-title="Cultura",TV Cultura SP
+https://streaming.cmais.com.br/live-tv-cultura-sp/smil:tv_cultura_sp.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RedeTVT" tvg-name="Rede TVT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/TVT_logo.png" group-title="Cultura",TVT
+https://video01.tvt.org.br/live/canal1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVSenado" tvg-name="TV Senado" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/46/TV_Senado_logo.png" group-title="Governo",TV Senado
+https://stream.senado.gov.br:8080/hls/tvsenado.m3u8
